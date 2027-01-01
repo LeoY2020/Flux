@@ -1,0 +1,12 @@
+{
+  "name": "flux",
+  "version": "2.0.0",
+  "private": true,
+  "description": "流体汉字 Flux — 汉字解构与动态书写可视化",
+  "scripts": {
+    "build:dict": "node scripts/build-dict.mjs"
+  },
+  "devDependencies": {
+    "pinyin-pro": "^3.29.5"
+  }
+}
