@@ -8,9 +8,7 @@
 
 ## Live Demo
 
-- GitHub Pages: <https://leoy2020.github.io/flux/>
-- Netlify: <https://flux-leoy.netlify.app/>
-- Vercel: <https://flux-leoy.vercel.app/>
+<https://flux-hanzi.netlify.app/>
 
 ## Features
 
